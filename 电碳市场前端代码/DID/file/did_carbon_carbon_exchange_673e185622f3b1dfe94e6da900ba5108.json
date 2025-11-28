@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108",
+  "created": "2025-11-27T15:27:57.175219",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEq+249rK7+yjVMhkOtBKYHfZu2vfS51Kj9uYYSBoLJIpw\n6QhoQTJGn2K54okpE6O/Hro0xqFuUBbiAHzu2UsINA==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108"
+    }
+  ],
+  "participantInfo": {
+    "type": "carbon_exchange",
+    "chinese_type": "碳交易所",
+    "name": "巨化集团",
+    "registration_date": "2025-11-27T15:27:57.175219",
+    "status": "active",
+    "exchange_license": "CARBON-EX-2025-003",
+    "region": "浙江"
+  }
+}

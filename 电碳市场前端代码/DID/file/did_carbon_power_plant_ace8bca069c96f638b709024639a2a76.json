@@ -1,0 +1,33 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76",
+  "created": "2025-11-27T15:27:53.944373",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEi+3IUcgmglDig9Ek6q3+QngLwBDDXw2ePimSOjeQBxCl\nP2y+Sq5aPjV+tznkT90Ps6mhyHfUKMt3MbEkt80/BA==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:power_plant:ace8bca069c96f638b709024639a2a76"
+    }
+  ],
+  "participantInfo": {
+    "type": "power_plant",
+    "chinese_type": "发电企业",
+    "name": "浙江浙能乐清发电有限责任公司",
+    "registration_date": "2025-11-27T15:27:53.944373",
+    "status": "active",
+    "power_capacity": "380.5",
+    "location": "浙江省",
+    "energy_type": "风力"
+  }
+}

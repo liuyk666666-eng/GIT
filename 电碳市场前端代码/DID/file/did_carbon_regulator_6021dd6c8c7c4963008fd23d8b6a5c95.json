@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95",
+  "created": "2025-11-27T15:28:25.624883",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEySrWWV1YCKBwKOrcxLGWhuXwXMQ4f5rHWEFr+6qqk5pL\nEWY0I22V6dmPVinO9ISY96JqKiTTSxIg8LLHZMDWsA==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95"
+    }
+  ],
+  "participantInfo": {
+    "type": "regulator",
+    "chinese_type": "监管机构",
+    "name": "宁波电碳监管所",
+    "registration_date": "2025-11-27T15:28:25.624883",
+    "status": "active",
+    "jurisdiction": "宁波",
+    "regulatory_level": "市"
+  }
+}

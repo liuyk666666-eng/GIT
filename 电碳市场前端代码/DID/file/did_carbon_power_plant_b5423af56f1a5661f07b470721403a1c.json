@@ -1,0 +1,33 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c",
+  "created": "2025-11-27T15:27:48.066783",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEUP94tXC/0hLgOaIIo82KXCrG9SDkq3yObgRuKvvK2Ayx\n/5bNW96WrOEA8FGaLrrMdSZ24RWGHCuom+Vx4OaUPQ==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c"
+    }
+  ],
+  "participantInfo": {
+    "type": "power_plant",
+    "chinese_type": "发电企业",
+    "name": "乐清湾光伏电站",
+    "registration_date": "2025-11-27T15:27:48.066783",
+    "status": "active",
+    "power_capacity": "360",
+    "location": "浙江省",
+    "energy_type": "太阳能"
+  }
+}

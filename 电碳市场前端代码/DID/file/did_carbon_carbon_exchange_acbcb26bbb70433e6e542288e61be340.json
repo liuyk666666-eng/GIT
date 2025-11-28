@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340",
+  "created": "2025-11-27T15:27:55.879358",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEWrEl+cJs4vDILSbez0d+JtW37l61HAyIUUC4YN15laV+\n/oy1K/5hlVIdFzJnKRWJ+yD3P3VTQ40vrSiNWLVTIQ==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340"
+    }
+  ],
+  "participantInfo": {
+    "type": "carbon_exchange",
+    "chinese_type": "碳交易所",
+    "name": "中国电信杭州智算中心",
+    "registration_date": "2025-11-27T15:27:55.879358",
+    "status": "active",
+    "exchange_license": "CARBON-EX-2025-002",
+    "region": "杭州"
+  }
+}

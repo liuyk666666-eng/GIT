@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325",
+  "created": "2025-11-27T15:28:30.692877",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEENr/slHF9MgrlxAkCOF2rN6KBmtdgd6AnRZxk65xoZp6\n2DOAIf+M955sw8aqgS4XnAasgJb+pDVbdtqEkXp1OQ==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325"
+    }
+  ],
+  "participantInfo": {
+    "type": "regulator",
+    "chinese_type": "监管机构",
+    "name": "金华电碳监管所",
+    "registration_date": "2025-11-27T15:28:30.692877",
+    "status": "active",
+    "jurisdiction": "金华",
+    "regulatory_level": "市"
+  }
+}

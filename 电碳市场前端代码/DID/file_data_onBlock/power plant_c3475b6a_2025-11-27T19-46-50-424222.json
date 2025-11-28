@@ -1,0 +1,10 @@
+{
+  "data": "{\"requirements\":[200,220,240,260,280],\"predictions\":[195,215,235,255,275]}",
+  "data_type": "power plant",
+  "data_hash": "da3bc22702beb12fd22631d8b5ce7f0a59a36e07fdd9a63b69b06c571873c218",
+  "signature": "7Rkbcv3gjJlW683rMo9gIhirHAUKX7R3m9wIDXb0yxZEavr5dpIza9xbkwQg8Xs4cOnbbobVBphLOXn/+qpbEA==",
+  "did": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a",
+  "timestamp": "2025-11-27T19:46:50.424222",
+  "metadata": {},
+  "version": "1.0"
+}

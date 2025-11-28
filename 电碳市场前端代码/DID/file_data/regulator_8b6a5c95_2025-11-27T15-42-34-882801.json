@@ -1,0 +1,10 @@
+{
+  "data": "{\"requirements\":[1000,1020,1040,1060,1080],\"predictions\":[995,1015,1035,1055,1075]}",
+  "data_type": "regulator",
+  "data_hash": "2ab3314891a45f2ab89c22554268a334079225f03f2ff4dce3a3ed711c40d95a",
+  "signature": "OdydunWcLdVPP9prcpaoClfyoS3gP3KBibTX6SWDJjT4rS2HKUZ1WVI233UZO7DTnFhkqbm2qdXxcTbaWspU/A==",
+  "did": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95",
+  "timestamp": "2025-11-27T15:42:34.882801",
+  "metadata": {},
+  "version": "1.0"
+}

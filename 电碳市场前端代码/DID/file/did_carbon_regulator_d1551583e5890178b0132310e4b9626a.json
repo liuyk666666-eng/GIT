@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:regulator:d1551583e5890178b0132310e4b9626a",
+  "created": "2025-11-27T15:28:29.211052",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:regulator:d1551583e5890178b0132310e4b9626a#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:regulator:d1551583e5890178b0132310e4b9626a",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEMla9uwNCYtECKVQ0fueJ35gpc1kt6T8ASNBgGaBC608t\nNyaDD49x7XLPuliWO2QPy4MQvVgCEQMs5vPqzTxlHg==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:regulator:d1551583e5890178b0132310e4b9626a#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:regulator:d1551583e5890178b0132310e4b9626a#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:regulator:d1551583e5890178b0132310e4b9626a"
+    }
+  ],
+  "participantInfo": {
+    "type": "regulator",
+    "chinese_type": "监管机构",
+    "name": "浙江电碳监管所",
+    "registration_date": "2025-11-27T15:28:29.211052",
+    "status": "active",
+    "jurisdiction": "浙江",
+    "regulatory_level": "省"
+  }
+}

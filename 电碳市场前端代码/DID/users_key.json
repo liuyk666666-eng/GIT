@@ -1,0 +1,93 @@
+[
+  {
+    "private_key_hex": "edc7791dab35ff3b0c592ad05cb6c06614e8cf57a0f5ce39a2ac131d6ecd7823",
+    "public_key_hex": "50ff78b570bfd212e039a208a3cd8a5c2ac6f520e4ab7c8e6e046e2afbcad80cb1ff96cd5bde96ace100f0519a2ebacc752676e115861c2ba89be571e0e6943d",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIO3HeR2rNf87DFkq0Fy2wGYU6M9XoPXOOaKsEx1uzXgjoAcGBSuBBAAKoUQDQgAEUP94\ntXC/0hLgOaIIo82KXCrG9SDkq3yObgRuKvvK2Ayx/5bNW96WrOEA8FGaLrrMdSZ24RWGHCuom+Vx\n4OaUPQ==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEUP94tXC/0hLgOaIIo82KXCrG9SDkq3yObgRuKvvK2Ayx\n/5bNW96WrOEA8FGaLrrMdSZ24RWGHCuom+Vx4OaUPQ==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c"
+  },
+  {
+    "private_key_hex": "6b9870393a00220e00206ae5eaae5108df3aa2abea0e12e48b20f7ec21d84e4e",
+    "public_key_hex": "c7d88a20c79b9eeb23e288b7dd963ee85561700b8ebb2540ca8543deaf016ec59484da940f95a542cba988f064c3368660be689fef9b9688981be5b5bdd9b751",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIGuYcDk6ACIOACBq5equUQjfOqKr6g4S5Isg9+wh2E5OoAcGBSuBBAAKoUQDQgAEx9iK\nIMebnusj4oi33ZY+6FVhcAuOuyVAyoVD3q8BbsWUhNqUD5WlQsupiPBkwzaGYL5on++bloiYG+W1\nvdm3UQ==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEx9iKIMebnusj4oi33ZY+6FVhcAuOuyVAyoVD3q8BbsWU\nhNqUD5WlQsupiPBkwzaGYL5on++bloiYG+W1vdm3UQ==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb"
+  },
+  {
+    "private_key_hex": "d6b95a8974ff4d92cbacf12c555da928796430205a75e8569db2350f4a3a1f69",
+    "public_key_hex": "cdf11074eace3621c97ed68dfcd77206abe8110157d8a0cfb8da131ca0a99c74e01e88d5846d9582e637e1b541f7947e30e919f24cd730d39828e717268a0236",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEINa5Wol0/02Sy6zxLFVdqSh5ZDAgWnXoVp2yNQ9KOh9poAcGBSuBBAAKoUQDQgAEzfEQ\ndOrONiHJftaN/NdyBqvoEQFX2KDPuNoTHKCpnHTgHojVhG2VguY34bVB95R+MOkZ8kzXMNOYKOcX\nJooCNg==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEzfEQdOrONiHJftaN/NdyBqvoEQFX2KDPuNoTHKCpnHTg\nHojVhG2VguY34bVB95R+MOkZ8kzXMNOYKOcXJooCNg==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c"
+  },
+  {
+    "private_key_hex": "202269bc46faab4b0a9a6591d89649e829066555dbdb74cafdd3dc1d7204ae65",
+    "public_key_hex": "8bedc851c8268250e283d124eaadfe42780bc010c35f0d9e3e29923a37900710a53f6cbe4aae5a3e357eb739e44fdd0fb3a9a1c877d428cb7731b124b7cd3f04",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEICAiabxG+qtLCpplkdiWSegpBmVV29t0yv3T3B1yBK5loAcGBSuBBAAKoUQDQgAEi+3I\nUcgmglDig9Ek6q3+QngLwBDDXw2ePimSOjeQBxClP2y+Sq5aPjV+tznkT90Ps6mhyHfUKMt3MbEk\nt80/BA==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEi+3IUcgmglDig9Ek6q3+QngLwBDDXw2ePimSOjeQBxCl\nP2y+Sq5aPjV+tznkT90Ps6mhyHfUKMt3MbEkt80/BA==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76"
+  },
+  {
+    "private_key_hex": "3efa61c545237e8dfc8a576879df5e7ef8332ce82b61de979a9cdb09c8ff309d",
+    "public_key_hex": "5ab125f9c26ce2f0c82d26decf477e26d5b7ee5eb51c0c885140b860dd7995a57efe8cb52bfe6195521d173267291589fb20f73f7553438d2fad288d58b55321",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEID76YcVFI36N/IpXaHnfXn74MyzoK2Hel5qc2wnI/zCdoAcGBSuBBAAKoUQDQgAEWrEl\n+cJs4vDILSbez0d+JtW37l61HAyIUUC4YN15laV+/oy1K/5hlVIdFzJnKRWJ+yD3P3VTQ40vrSiN\nWLVTIQ==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEWrEl+cJs4vDILSbez0d+JtW37l61HAyIUUC4YN15laV+\n/oy1K/5hlVIdFzJnKRWJ+yD3P3VTQ40vrSiNWLVTIQ==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340"
+  },
+  {
+    "private_key_hex": "ed120fe5b1b9f0c0995150d578a875bdbda8f80d8569c772efe152a424e1c231",
+    "public_key_hex": "abedb8f6b2bbfb28d532190eb412981df66edaf7d2e752a3f6e618481a0b248a70e908684132469f62b9e2892913a3bf1eba34c6a16e5016e2007ceed94b0834",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIO0SD+WxufDAmVFQ1Xiodb29qPgNhWnHcu/hUqQk4cIxoAcGBSuBBAAKoUQDQgAEq+24\n9rK7+yjVMhkOtBKYHfZu2vfS51Kj9uYYSBoLJIpw6QhoQTJGn2K54okpE6O/Hro0xqFuUBbiAHzu\n2UsINA==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEq+249rK7+yjVMhkOtBKYHfZu2vfS51Kj9uYYSBoLJIpw\n6QhoQTJGn2K54okpE6O/Hro0xqFuUBbiAHzu2UsINA==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108"
+  },
+  {
+    "private_key_hex": "188c23d7ccca542c124b0017662bc4ac7081a39c303601f6f16093b2a1db2009",
+    "public_key_hex": "68563a7619fa128fe3466bdd6691c750cbde002f010ddcbdabaa1ec79d1fa616446d7ec6ccc2f5ceea1f14f0c5fcafb2dbbd4fff2d59c4de1e9ef4a5f7ab9513",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIBiMI9fMylQsEksAF2YrxKxwgaOcMDYB9vFgk7Kh2yAJoAcGBSuBBAAKoUQDQgAEaFY6\ndhn6Eo/jRmvdZpHHUMveAC8BDdy9q6oex50fphZEbX7GzML1zuofFPDF/K+y271P/y1ZxN4envSl\n96uVEw==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEaFY6dhn6Eo/jRmvdZpHHUMveAC8BDdy9q6oex50fphZE\nbX7GzML1zuofFPDF/K+y271P/y1ZxN4envSl96uVEw==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588"
+  },
+  {
+    "private_key_hex": "2e9910ea886ef78b473feb4185fe8da45d0150463ff8072f18670d2e56fcd1c0",
+    "public_key_hex": "6bd74a7608f361f6f009a592dabd61c4666d26d02b8cc7ba6af20d08810fdb3db77828afa47cab093bfa5c21efb98eeb23ebc8453165aac71c79a6b422b03493",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIC6ZEOqIbveLRz/rQYX+jaRdAVBGP/gHLxhnDS5W/NHAoAcGBSuBBAAKoUQDQgAEa9dK\ndgjzYfbwCaWS2r1hxGZtJtArjMe6avINCIEP2z23eCivpHyrCTv6XCHvuY7rI+vIRTFlqscceaa0\nIrA0kw==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEa9dKdgjzYfbwCaWS2r1hxGZtJtArjMe6avINCIEP2z23\neCivpHyrCTv6XCHvuY7rI+vIRTFlqscceaa0IrA0kw==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf"
+  },
+  {
+    "private_key_hex": "2f6970160bbc0328828e4a8899bac5ca5dbd214c024b946de3d250a25850dc6a",
+    "public_key_hex": "c92ad6595d5808a07028eadcc4b19686e5f05cc4387f9ac758416bfbaaaa939a4b116634236d95e9d98f5629cef48498f7a26a2a24d34b1220f0b2c764c0d6b0",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIC9pcBYLvAMogo5KiJm6xcpdvSFMAkuUbePSUKJYUNxqoAcGBSuBBAAKoUQDQgAEySrW\nWV1YCKBwKOrcxLGWhuXwXMQ4f5rHWEFr+6qqk5pLEWY0I22V6dmPVinO9ISY96JqKiTTSxIg8LLH\nZMDWsA==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEySrWWV1YCKBwKOrcxLGWhuXwXMQ4f5rHWEFr+6qqk5pL\nEWY0I22V6dmPVinO9ISY96JqKiTTSxIg8LLHZMDWsA==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95"
+  },
+  {
+    "private_key_hex": "6f4c9b9ccdebcbef927f4b4ed49108a8ddf603990b4c372519dd9a4902c3c1d6",
+    "public_key_hex": "863a75b191cddc2a8c0798fdf17e3044da33b8a2766ec0ffa5bb0b9f558a13612be60701fe61ab007b69e8ea85ede77feebc8fa3c77fcbc5f569f791429e9729",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIG9Mm5zN68vvkn9LTtSRCKjd9gOZC0w3JRndmkkCw8HWoAcGBSuBBAAKoUQDQgAEhjp1\nsZHN3CqMB5j98X4wRNozuKJ2bsD/pbsLn1WKE2Er5gcB/mGrAHtp6OqF7ed/7ryPo8d/y8X1afeR\nQp6XKQ==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEhjp1sZHN3CqMB5j98X4wRNozuKJ2bsD/pbsLn1WKE2Er\n5gcB/mGrAHtp6OqF7ed/7ryPo8d/y8X1afeRQp6XKQ==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8"
+  },
+  {
+    "private_key_hex": "1084515ddbe8010b6006d601dc2d4587cfa402f139d355e9450dcef6ae5fe333",
+    "public_key_hex": "3256bdbb034262d1022954347ee789df982973592de93f0048d06019a042eb4f2d3726830f8f71ed72cfba58963b640fcb8310bd580211032ce6f3eacd3c651e",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIBCEUV3b6AELYAbWAdwtRYfPpALxOdNV6UUNzvauX+MzoAcGBSuBBAAKoUQDQgAEMla9\nuwNCYtECKVQ0fueJ35gpc1kt6T8ASNBgGaBC608tNyaDD49x7XLPuliWO2QPy4MQvVgCEQMs5vPq\nzTxlHg==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEMla9uwNCYtECKVQ0fueJ35gpc1kt6T8ASNBgGaBC608t\nNyaDD49x7XLPuliWO2QPy4MQvVgCEQMs5vPqzTxlHg==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:regulator:d1551583e5890178b0132310e4b9626a"
+  },
+  {
+    "private_key_hex": "90732ae5d3f7c899da964ff7dcaa87814a85ef90e1821738172bce8aa410e6eb",
+    "public_key_hex": "10daffb251c5f4c82b97102408e176acde8a066b5d81de809d167193ae71a19a7ad8338021ff8cf79e6cc3c6aa812e179c06ac8096fea4355b76da84917a7539",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIJBzKuXT98iZ2pZP99yqh4FKhe+Q4YIXOBcrzoqkEObroAcGBSuBBAAKoUQDQgAEENr/\nslHF9MgrlxAkCOF2rN6KBmtdgd6AnRZxk65xoZp62DOAIf+M955sw8aqgS4XnAasgJb+pDVbdtqE\nkXp1OQ==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEENr/slHF9MgrlxAkCOF2rN6KBmtdgd6AnRZxk65xoZp6\n2DOAIf+M955sw8aqgS4XnAasgJb+pDVbdtqEkXp1OQ==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325"
+  },
+  {
+    "private_key_hex": "2ca3e49f9bd2a2fbcb9b4f0dbb2acd8aa87677f660562bbcd299d3d70b51bf79",
+    "public_key_hex": "360dcaea0513eacdfd1c3beee4b66639451364a9923e0b61620340a0a5e85290141bafd1ce0fed5e6a763b5971238574995b6bcd1cd52bc5159ffb0d6d35f62b",
+    "private_key_pem": "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEICyj5J+b0qL7y5tPDbsqzYqodnf2YFYrvNKZ09cLUb95oAcGBSuBBAAKoUQDQgAENg3K\n6gUT6s39HDvu5LZmOUUTZKmSPgthYgNAoKXoUpAUG6/Rzg/tXmp2O1lxI4V0mVtrzRzVK8UVn/sN\nbTX2Kw==\n-----END EC PRIVATE KEY-----\n",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAENg3K6gUT6s39HDvu5LZmOUUTZKmSPgthYgNAoKXoUpAU\nG6/Rzg/tXmp2O1lxI4V0mVtrzRzVK8UVn/sNbTX2Kw==\n-----END PUBLIC KEY-----\n",
+    "did": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a"
+  }
+]

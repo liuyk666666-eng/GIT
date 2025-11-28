@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8",
+  "created": "2025-11-27T15:28:27.631612",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEhjp1sZHN3CqMB5j98X4wRNozuKJ2bsD/pbsLn1WKE2Er\n5gcB/mGrAHtp6OqF7ed/7ryPo8d/y8X1afeRQp6XKQ==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8"
+    }
+  ],
+  "participantInfo": {
+    "type": "regulator",
+    "chinese_type": "监管机构",
+    "name": "杭州电碳监管所",
+    "registration_date": "2025-11-27T15:28:27.631612",
+    "status": "active",
+    "jurisdiction": "杭州",
+    "regulatory_level": "市"
+  }
+}

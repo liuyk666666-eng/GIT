@@ -1,0 +1,10 @@
+{
+  "data": "{\"requirements\":[900,920,940,960,980],\"predictions\":[895,915,935,955,975]}",
+  "data_type": "carbon exchange",
+  "data_hash": "cbcd4833e2a6f7c0d61f96c23bf22563be18f2e2de9c81050e654668ce0a6068",
+  "signature": "neAdXooJJvGratPSsToSFnIJ4HVDwXFwSYNtzcZfKkF8oCDmBRzNP8WOstBjWWMOxBgWDUXCGjroJgxXaWIf5Q==",
+  "did": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf",
+  "timestamp": "2025-11-27T15:41:56.186189",
+  "metadata": {},
+  "version": "1.0"
+}

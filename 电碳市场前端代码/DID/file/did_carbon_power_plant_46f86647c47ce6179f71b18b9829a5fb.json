@@ -1,0 +1,33 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb",
+  "created": "2025-11-27T15:27:50.653478",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEx9iKIMebnusj4oi33ZY+6FVhcAuOuyVAyoVD3q8BbsWU\nhNqUD5WlQsupiPBkwzaGYL5on++bloiYG+W1vdm3UQ==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb"
+    }
+  ],
+  "participantInfo": {
+    "type": "power_plant",
+    "chinese_type": "发电企业",
+    "name": "嘉兴发电厂",
+    "registration_date": "2025-11-27T15:27:50.653478",
+    "status": "active",
+    "power_capacity": "421.3",
+    "location": "浙江省",
+    "energy_type": "火力"
+  }
+}

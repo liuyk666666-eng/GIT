@@ -1,0 +1,106 @@
+[
+  {
+    "did": "did:carbon:power_plant:b5423af56f1a5661f07b470721403a1c",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEUP94tXC/0hLgOaIIo82KXCrG9SDkq3yObgRuKvvK2Ayx\n/5bNW96WrOEA8FGaLrrMdSZ24RWGHCuom+Vx4OaUPQ==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "power_plant",
+    "name": "乐清湾光伏电站",
+    "registration_date": "2025-11-27T15:27:48.066783",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:power_plant:46f86647c47ce6179f71b18b9829a5fb",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEx9iKIMebnusj4oi33ZY+6FVhcAuOuyVAyoVD3q8BbsWU\nhNqUD5WlQsupiPBkwzaGYL5on++bloiYG+W1vdm3UQ==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "power_plant",
+    "name": "嘉兴发电厂",
+    "registration_date": "2025-11-27T15:27:50.653478",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEzfEQdOrONiHJftaN/NdyBqvoEQFX2KDPuNoTHKCpnHTg\nHojVhG2VguY34bVB95R+MOkZ8kzXMNOYKOcXJooCNg==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "power_plant",
+    "name": "国能浙江北仑电厂",
+    "registration_date": "2025-11-27T15:27:52.454669",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:power_plant:ace8bca069c96f638b709024639a2a76",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEi+3IUcgmglDig9Ek6q3+QngLwBDDXw2ePimSOjeQBxCl\nP2y+Sq5aPjV+tznkT90Ps6mhyHfUKMt3MbEkt80/BA==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "power_plant",
+    "name": "浙江浙能乐清发电有限责任公司",
+    "registration_date": "2025-11-27T15:27:53.944373",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:carbon_exchange:acbcb26bbb70433e6e542288e61be340",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEWrEl+cJs4vDILSbez0d+JtW37l61HAyIUUC4YN15laV+\n/oy1K/5hlVIdFzJnKRWJ+yD3P3VTQ40vrSiNWLVTIQ==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "carbon_exchange",
+    "name": "中国电信杭州智算中心",
+    "registration_date": "2025-11-27T15:27:55.879358",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:carbon_exchange:673e185622f3b1dfe94e6da900ba5108",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEq+249rK7+yjVMhkOtBKYHfZu2vfS51Kj9uYYSBoLJIpw\n6QhoQTJGn2K54okpE6O/Hro0xqFuUBbiAHzu2UsINA==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "carbon_exchange",
+    "name": "巨化集团",
+    "registration_date": "2025-11-27T15:27:57.175219",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEaFY6dhn6Eo/jRmvdZpHHUMveAC8BDdy9q6oex50fphZE\nbX7GzML1zuofFPDF/K+y271P/y1ZxN4envSl96uVEw==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "carbon_exchange",
+    "name": "杭州电碳交易所",
+    "registration_date": "2025-11-27T15:27:58.482505",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEa9dKdgjzYfbwCaWS2r1hxGZtJtArjMe6avINCIEP2z23\neCivpHyrCTv6XCHvuY7rI+vIRTFlqscceaa0IrA0kw==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "carbon_exchange",
+    "name": "金华电碳交易所",
+    "registration_date": "2025-11-27T15:27:59.848741",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:regulator:6021dd6c8c7c4963008fd23d8b6a5c95",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEySrWWV1YCKBwKOrcxLGWhuXwXMQ4f5rHWEFr+6qqk5pL\nEWY0I22V6dmPVinO9ISY96JqKiTTSxIg8LLHZMDWsA==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "regulator",
+    "name": "宁波电碳监管所",
+    "registration_date": "2025-11-27T15:28:25.624883",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:regulator:12b00217c13c42ecb3004d600b8372c8",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEhjp1sZHN3CqMB5j98X4wRNozuKJ2bsD/pbsLn1WKE2Er\n5gcB/mGrAHtp6OqF7ed/7ryPo8d/y8X1afeRQp6XKQ==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "regulator",
+    "name": "杭州电碳监管所",
+    "registration_date": "2025-11-27T15:28:27.631612",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:regulator:d1551583e5890178b0132310e4b9626a",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEMla9uwNCYtECKVQ0fueJ35gpc1kt6T8ASNBgGaBC608t\nNyaDD49x7XLPuliWO2QPy4MQvVgCEQMs5vPqzTxlHg==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "regulator",
+    "name": "浙江电碳监管所",
+    "registration_date": "2025-11-27T15:28:29.211052",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:regulator:02f6cc38d11621cd5a0ac037aef7a325",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEENr/slHF9MgrlxAkCOF2rN6KBmtdgd6AnRZxk65xoZp6\n2DOAIf+M955sw8aqgS4XnAasgJb+pDVbdtqEkXp1OQ==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "regulator",
+    "name": "金华电碳监管所",
+    "registration_date": "2025-11-27T15:28:30.692877",
+    "status": "active"
+  },
+  {
+    "did": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAENg3K6gUT6s39HDvu5LZmOUUTZKmSPgthYgNAoKXoUpAU\nG6/Rzg/tXmp2O1lxI4V0mVtrzRzVK8UVn/sNbTX2Kw==\n-----END PUBLIC KEY-----\n",
+    "participant_type": "power_plant",
+    "name": "国华宁海发电厂分厂",
+    "registration_date": "2025-11-27T19:46:27.090479",
+    "status": "active"
+  }
+]

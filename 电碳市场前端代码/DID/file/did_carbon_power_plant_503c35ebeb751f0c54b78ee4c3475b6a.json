@@ -1,0 +1,33 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a",
+  "created": "2025-11-27T19:46:27.090479",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAENg3K6gUT6s39HDvu5LZmOUUTZKmSPgthYgNAoKXoUpAU\nG6/Rzg/tXmp2O1lxI4V0mVtrzRzVK8UVn/sNbTX2Kw==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:power_plant:503c35ebeb751f0c54b78ee4c3475b6a"
+    }
+  ],
+  "participantInfo": {
+    "type": "power_plant",
+    "chinese_type": "发电企业",
+    "name": "国华宁海发电厂分厂",
+    "registration_date": "2025-11-27T19:46:27.090479",
+    "status": "active",
+    "power_capacity": "125",
+    "location": "浙江省",
+    "energy_type": "风力"
+  }
+}

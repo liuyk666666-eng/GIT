@@ -1,0 +1,33 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c",
+  "created": "2025-11-27T15:27:52.454669",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEzfEQdOrONiHJftaN/NdyBqvoEQFX2KDPuNoTHKCpnHTg\nHojVhG2VguY34bVB95R+MOkZ8kzXMNOYKOcXJooCNg==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:power_plant:6804d95ac80a6c257b6469d4efd7ec6c"
+    }
+  ],
+  "participantInfo": {
+    "type": "power_plant",
+    "chinese_type": "发电企业",
+    "name": "国能浙江北仑电厂",
+    "registration_date": "2025-11-27T15:27:52.454669",
+    "status": "active",
+    "power_capacity": "4000",
+    "location": "浙江省",
+    "energy_type": "火力"
+  }
+}

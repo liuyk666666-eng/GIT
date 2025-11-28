@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588",
+  "created": "2025-11-27T15:27:58.482505",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEaFY6dhn6Eo/jRmvdZpHHUMveAC8BDdy9q6oex50fphZE\nbX7GzML1zuofFPDF/K+y271P/y1ZxN4envSl96uVEw==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:carbon_exchange:700f0b724278c1d6ac877b54c1d0b588"
+    }
+  ],
+  "participantInfo": {
+    "type": "carbon_exchange",
+    "chinese_type": "碳交易所",
+    "name": "杭州电碳交易所",
+    "registration_date": "2025-11-27T15:27:58.482505",
+    "status": "active",
+    "exchange_license": "CARBON-EX-2025-001",
+    "region": "杭州"
+  }
+}

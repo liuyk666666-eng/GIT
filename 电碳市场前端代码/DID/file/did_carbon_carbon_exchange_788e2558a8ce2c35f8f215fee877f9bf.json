@@ -1,0 +1,32 @@
+{
+  "@context": "https://www.w3.org/ns/did/v1",
+  "id": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf",
+  "created": "2025-11-27T15:27:59.848741",
+  "verificationMethod": [
+    {
+      "id": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf#keys-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEa9dKdgjzYfbwCaWS2r1hxGZtJtArjMe6avINCIEP2z23\neCivpHyrCTv6XCHvuY7rI+vIRTFlqscceaa0IrA0kw==\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "authentication": [
+    "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf#keys-1"
+  ],
+  "service": [
+    {
+      "id": "did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf#carbon-service",
+      "type": "CarbonTraceService",
+      "serviceEndpoint": "https://api.carbon-trace.com/did:carbon:carbon_exchange:788e2558a8ce2c35f8f215fee877f9bf"
+    }
+  ],
+  "participantInfo": {
+    "type": "carbon_exchange",
+    "chinese_type": "碳交易所",
+    "name": "金华电碳交易所",
+    "registration_date": "2025-11-27T15:27:59.848741",
+    "status": "active",
+    "exchange_license": "CARBON-EX-2025-004",
+    "region": "金华"
+  }
+}
